@@ -201,7 +201,7 @@
 	<div class="ck-set" hidden><label><input type="checkbox" checked disabled> Necesarias: idioma y su elección de cookies (siempre activas)</label><label><input type="checkbox" id="ck-map"> Contenido externo: Google Maps</label></div>
 	<div class="cb"><button type="button" class="ok" data-c="all">Aceptar todas</button><button type="button" data-c="need">Solo necesarias</button><button type="button" data-c="set" class="ck-s">Configurar</button><button type="button" data-c="save" class="ck-save" hidden>Guardar selección</button></div>
 </div>
-<script>(function(){var c=document.getElementById("cookies"),v=null;try{v=localStorage.getItem("dh-ck");var t=+localStorage.getItem("dh-ck-t")||0;if(v&&Date.now()-t>31536e6)v=null}catch(e){}document.documentElement.setAttribute("data-ck",v||"");if(!v)c.hidden=false})();</script>
+<script>(function(){var c=document.getElementById("cookies"),v=null;try{v=localStorage.getItem("dh-ck");var t=+localStorage.getItem("dh-ck-t")||0;if(v&&Date.now()-t>31536e6)v=null}catch(e){}document.documentElement.setAttribute("data-ck",v||"");})();</script>
 <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/es/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/dobrahome/*","/es/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
